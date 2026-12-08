@@ -31,6 +31,7 @@ Read the game telemetry to enable rev lights
 ## Virtual Devices
 Creating virtual devices to merge/alter real devices (to work around compatibility issues etc):
 - [protopedal](https://gitlab.com/openirseny/protopedal)
+- [USBAnywhere](https://github.com/oscarlosu-lab/USBAnywhere) (Open-source USB-over-IP client & Linux/Raspberry Pi server to pass FFB wheels and pedals over LAN/Wi-Fi)
   
 Check out [Peripherals Help](/Additional/Peripherals-Help.md) for other help with Peripherals
 
